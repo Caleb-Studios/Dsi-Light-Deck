@@ -17,3 +17,5 @@ The orange charging light follows the charger, so the app only shows whether the
 ## Screenshots
 
 I'll add a photo of it running on my DSi here.
+
+![light deck screenshot](light.jpg)
